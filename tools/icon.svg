@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f8792"/><stop offset=".55" stop-color="#cfd8dc"/><stop offset="1" stop-color="#f3f5f4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f0862b" stop-opacity=".38"/><stop offset="1" stop-color="#f0862b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#151a1e"/>
+  <circle cx="256" cy="256" r="210" fill="url(#glow)"/>
+  <!-- Самка форели: полное округлое брюхо, маленькая круглая голова, ровная челюсть -->
+  <g transform="translate(0 96)">
+    <path d="M432 138 L505 75 L478 160 L505 245 L432 182 Z" fill="#8ea3ad"/>
+    <path d="M172 82 L200 32 L246 38 L292 70 Z" fill="#7d929c"/>
+    <path d="M40 160 C70 105 130 78 200 72 C280 66 380 100 432 138 L438 160 L432 182 C380 215 300 252 230 258 C150 262 70 215 40 160 Z" fill="url(#body)"/>
+    <path d="M70 205 C120 245 180 258 230 258 C300 252 380 215 432 182 C380 225 290 272 220 268 C160 264 100 240 70 205 Z" fill="#ffffff" opacity=".35"/>
+    <path d="M60 168 C160 152 300 150 425 160" fill="none" stroke="#e9637a" stroke-width="11" stroke-linecap="round" opacity=".85"/>
+    <path d="M150 106 Q174 160 150 214" fill="none" stroke="#5f747e" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    <path d="M150 200 L188 246 L208 212 Z" fill="#9fb1ba"/>
+    <g fill="#3b4a52" opacity=".55">
+      <circle cx="210" cy="118" r="5"/><circle cx="255" cy="108" r="4"/><circle cx="300" cy="122" r="5"/><circle cx="340" cy="136" r="4"/>
+      <circle cx="380" cy="150" r="4"/><circle cx="232" cy="132" r="3.5"/><circle cx="285" cy="146" r="3.5"/>
+    </g>
+    <circle cx="90" cy="142" r="11" fill="#151a1e"/><circle cx="94" cy="138" r="3.5" fill="#ffffff"/>
+    <g fill="#f0862b" stroke="#c9621a" stroke-width="3">
+      <circle cx="228" cy="228" r="15"/><circle cx="262" cy="232" r="15"/><circle cx="294" cy="220" r="14"/>
+      <circle cx="246" cy="200" r="14"/><circle cx="280" cy="202" r="13"/><circle cx="312" cy="202" r="12"/>
+    </g>
+  </g>
+</svg>

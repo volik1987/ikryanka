@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Икрянка — форель с икрой по фото</title>
+<meta name="description" content="Сфотографируйте форель на витрине — приложение оценит вероятность, что это самка с икрой, и поможет накопить снимки для обучения модели.">
+<meta name="theme-color" content="#151a1e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Икрянка">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <button class="tb" id="btnBack" hidden aria-label="Назад"></button>
+    <div class="brand"><b>Икрянка</b><small id="brandSub">форель с икрой по фото</small></div>
+    <button class="tb" id="btnHistory" aria-label="История снимков"></button>
+    <button class="tb" id="btnSettings" aria-label="Настройки"></button>
+  </header>
+  <div class="install-hint" id="installHint" hidden>
+    <div>Добавьте на главный экран: <b>Поделиться</b> → <b>На экран «Домой»</b> — камера и история всегда будут под рукой.</div>
+    <button class="tb" id="btnInstallClose" aria-label="Закрыть подсказку">✕</button>
+  </div>
+  <main>
+    <!-- Камера -->
+    <section class="view on" id="view-camera">
+      <div class="cam" id="cam">
+        <video id="camVideo" autoplay playsinline muted></video>
+        <div class="cam-guide" id="camGuide" hidden>
+          <svg viewBox="0 0 512 320" aria-hidden="true">
+            <path d="M40 160 C70 105 130 78 200 72 C280 66 380 100 432 138 L438 160 L432 182 C380 215 300 252 230 258 C150 262 70 215 40 160 Z M432 138 L505 75 L478 160 L505 245 L432 182"/>
+          </svg>
+          <span>Рыба целиком, сбоку, без бликов</span>
+        </div>
+        <div class="cam-off" id="camOff" hidden><p id="camOffWhy"></p></div>
+      </div>
+      <details class="tips">
+        <summary>Как снимать, чтобы оценка была точнее</summary>
+        <ul>
+          <li>Снимайте сбоку: нужен профиль — линия брюха и голова целиком.</li>
+          <li>Рыба в кадре полностью, от носа до хвоста.</li>
+          <li>Сдвиньтесь чуть в сторону от ламп витрины, чтобы не было бликов.</li>
+          <li>Несколько рыб в кадре — оценивайте по одной, лучше снять каждую отдельно.</li>
+          <li>Охлаждённая рыба «читается» лучше замороженной в глазури.</li>
+        </ul>
+      </details>
+      <div class="shutter-row">
+        <button class="round" id="btnGallery"><span class="ric"></span>Галерея</button>
+        <button class="shutter" id="btnShutter" aria-label="Снять фото"></button>
+        <button class="round" id="btnSample"><span class="ric"></span>Пример</button>
+      </div>
+    </section>
+    <!-- Остальные экраны рисует app.js -->
+    <section class="view" id="view-result"></section>
+    <section class="view" id="view-rules"></section>
+    <section class="view" id="view-history"></section>
+    <section class="view" id="view-detail"></section>
+    <section class="view" id="view-settings"></section>
+  </main>
+  <div class="modal" id="photoModal" hidden><img alt="Снимок крупнее"></div>
+  <div class="toast" id="toast" hidden></div>
+</div>
+<input type="file" id="fileShoot" accept="image/*" capture="environment" hidden>
+<input type="file" id="fileGallery" accept="image/*" hidden>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Икрянка — форель с икрой по фото",
+  "short_name": "Икрянка",
+  "description": "Сфотографируйте форель на витрине — приложение оценит вероятность, что это самка с икрой",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#151a1e",
+  "theme_color": "#151a1e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
